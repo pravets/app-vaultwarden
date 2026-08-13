@@ -1,4 +1,4 @@
-# Home Assistant Community App: Vaultwarden
+# Vaultwarden
 
 [![GitHub Release][releases-shield]][releases]
 ![Project Stage][project-stage-shield]
@@ -10,13 +10,6 @@
 [![Github Actions][github-actions-shield]][github-actions]
 ![Project Maintenance][maintenance-shield]
 [![GitHub Activity][commits-shield]][commits]
-
-[![Discord][discord-shield]][discord]
-[![Community Forum][forum-shield]][forum]
-
-[![Sponsor Frenck via GitHub Sponsors][github-sponsors-shield]][github-sponsors]
-
-[![Support Frenck on Patreon][patreon-shield]][patreon]
 
 Open source password management solution.
 
@@ -41,16 +34,22 @@ email, bank, and other important accounts. USE A PASSWORD MANAGER!
 
 ![Bitwarden Preview](images/screenshot.png)
 
+## Installation
+
+This is an add-on for Home Assistant. The easiest way to install it is
+through the [pravets/ha-addons][repository] repository:
+
+1. Add the repository `https://github.com/pravets/ha-addons`
+   (Supervisor → Add-on Store → ⋮ → Repositories).
+1. Install the **Vaultwarden** add-on.
+1. Follow the [documentation][docs] for configuration.
+
 ## Support
 
 Got questions?
 
 You have several options to get them answered:
 
-- The [Home Assistant Community Apps Discord chat server][discord] for app
-  support and feature requests.
-- The [Home Assistant Discord chat server][discord-ha] for general Home
-  Assistant discussions and questions.
 - The Home Assistant [Community Forum][forum].
 - Join the [Reddit subreddit][reddit] in [/r/homeassistant][reddit]
 
@@ -68,23 +67,19 @@ Thank you for being involved! :heart_eyes:
 
 ## Authors & contributors
 
-The original setup of this repository is by [Franck Nijhof][frenck].
+This is a fork of the [Home Assistant Community Add-on: Vaultwarden][upstream]
+originally created by [Franck Nijhof][frenck]. Maintained by
+[Iosif Pravets][pravets].
 
 For a full list of all authors and contributors,
 check [the contributor's page][contributors].
-
-## We have got some Home Assistant apps for you
-
-Want some more functionality to your Home Assistant instance?
-
-We have created multiple apps for Home Assistant. For a full list, check out
-our [GitHub Repository][repository].
 
 ## License
 
 MIT License
 
 Copyright (c) 2019-2026 Franck Nijhof
+Copyright (c) 2026 Iosif Pravets
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -106,28 +101,22 @@ SOFTWARE.
 
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
-[commits-shield]: https://img.shields.io/github/commit-activity/y/hassio-addons/app-vaultwarden.svg
-[commits]: https://github.com/hassio-addons/app-vaultwarden/commits/main
-[contributors]: https://github.com/hassio-addons/app-vaultwarden/graphs/contributors
-[discord-ha]: https://discord.gg/c5DvZ4e
-[discord-shield]: https://img.shields.io/discord/478094546522079232.svg
-[discord]: https://discord.me/hassioaddons
-[docs]: https://github.com/hassio-addons/app-vaultwarden/blob/main/vaultwarden/DOCS.md
-[forum-shield]: https://img.shields.io/badge/community-forum-brightgreen.svg
-[forum]: https://community.home-assistant.io/t/home-assistant-community-add-on-bitwarden-rs/115573?u=frenck
+[commits-shield]: https://img.shields.io/github/commit-activity/y/pravets/app-vaultwarden.svg
+[commits]: https://github.com/pravets/app-vaultwarden/commits/master
+[contributors]: https://github.com/pravets/app-vaultwarden/graphs/contributors
+[docs]: https://github.com/pravets/app-vaultwarden/blob/master/vaultwarden/DOCS.md
+[forum]: https://community.home-assistant.io/t/home-assistant-community-add-on-bitwarden-rs/115573
 [frenck]: https://github.com/frenck
-[github-actions-shield]: https://github.com/hassio-addons/app-vaultwarden/workflows/CI/badge.svg
-[github-actions]: https://github.com/hassio-addons/app-vaultwarden/actions
-[github-sponsors-shield]: https://frenck.dev/wp-content/uploads/2019/12/github_sponsor.png
-[github-sponsors]: https://github.com/sponsors/frenck
-[issue]: https://github.com/hassio-addons/app-vaultwarden/issues
-[license-shield]: https://img.shields.io/github/license/hassio-addons/app-vaultwarden.svg
+[github-actions-shield]: https://github.com/pravets/app-vaultwarden/workflows/CI/badge.svg
+[github-actions]: https://github.com/pravets/app-vaultwarden/actions
+[issue]: https://github.com/pravets/app-vaultwarden/issues
+[license-shield]: https://img.shields.io/github/license/pravets/app-vaultwarden.svg
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
-[patreon-shield]: https://frenck.dev/wp-content/uploads/2019/12/patreon.png
-[patreon]: https://www.patreon.com/frenck
+[pravets]: https://github.com/pravets
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
 [reddit]: https://reddit.com/r/homeassistant
-[releases-shield]: https://img.shields.io/github/release/hassio-addons/app-vaultwarden.svg
-[releases]: https://github.com/hassio-addons/app-vaultwarden/releases
-[repository]: https://github.com/hassio-addons/repository
+[releases-shield]: https://img.shields.io/github/release/pravets/app-vaultwarden.svg
+[releases]: https://github.com/pravets/app-vaultwarden/releases
+[repository]: https://github.com/pravets/ha-addons
+[upstream]: https://github.com/hassio-addons/app-vaultwarden
 [vaultwarden]: https://github.com/dani-garcia/vaultwarden

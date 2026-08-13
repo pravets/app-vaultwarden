@@ -1,4 +1,4 @@
-# Home Assistant Community App: Vaultwarden
+# Vaultwarden
 
 Bitwarden is an open-source password manager that can store sensitive
 information such as website credentials in an encrypted vault.
@@ -20,11 +20,8 @@ email, bank, and other important accounts. USE A PASSWORD MANAGER!
 The installation of this app is pretty straightforward and not different in
 comparison to installing any other Home Assistant app.
 
-1. Click the Home Assistant My button below to open the app on your Home
-   Assistant instance.
-
-   [![Open this app in your Home Assistant instance.][addon-badge]][addon]
-
+1. Add the repository `https://github.com/pravets/ha-addons`
+   (Supervisor → Add-on Store → ⋮ → Repositories).
 1. Click the "Install" button to install the app.
 1. Start the "Vaultwarden" app.
 1. Check the logs of the "Vaultwarden" app to see if everything
@@ -130,10 +127,6 @@ Got questions?
 
 You have several options to get them answered:
 
-- The [Home Assistant Community Apps Discord chat server][discord] for app
-  support and feature requests.
-- The [Home Assistant Discord chat server][discord-ha] for general Home
-  Assistant discussions and questions.
 - The Home Assistant [Community Forum][forum].
 - Join the [Reddit subreddit][reddit] in [/r/homeassistant][reddit]
 
@@ -141,16 +134,16 @@ You could also [open an issue here][issue] GitHub.
 
 ## Authors & contributors
 
-The original setup of this repository is by [Franck Nijhof][frenck].
-
-For a full list of all authors and contributors,
-check [the contributor's page][contributors].
+This is a fork of the [Home Assistant Community Add-on: Vaultwarden][upstream]
+originally created by [Franck Nijhof][frenck]. Maintained by
+[Iosif Pravets][pravets].
 
 ## License
 
 MIT License
 
 Copyright (c) 2019-2026 Franck Nijhof
+Copyright (c) 2026 Iosif Pravets
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -170,15 +163,13 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-[addon-badge]: https://my.home-assistant.io/badges/supervisor_addon.svg
-[addon]: https://my.home-assistant.io/redirect/supervisor_addon/?addon=a0d7b954_bitwarden&repository_url=https%3A%2F%2Fgithub.com%2Fhassio-addons%2Frepository
-[contributors]: https://github.com/hassio-addons/app-vaultwarden/graphs/contributors
-[discord-ha]: https://discord.gg/c5DvZ4e
-[discord]: https://discord.me/hassioaddons
-[forum]: https://community.home-assistant.io/t/home-assistant-community-add-on-bitwarden-rs/115573?u=frenck
+[contributors]: https://github.com/pravets/app-vaultwarden/graphs/contributors
+[forum]: https://community.home-assistant.io/t/home-assistant-community-add-on-bitwarden-rs/115573
 [frenck]: https://github.com/frenck
-[issue]: https://github.com/hassio-addons/app-vaultwarden/issues
+[issue]: https://github.com/pravets/app-vaultwarden/issues
+[pravets]: https://github.com/pravets
 [reddit]: https://reddit.com/r/homeassistant
-[releases]: https://github.com/hassio-addons/app-vaultwarden/releases
+[releases]: https://github.com/pravets/app-vaultwarden/releases
 [semver]: https://semver.org/spec/v2.0.0.html
+[upstream]: https://github.com/hassio-addons/app-vaultwarden
 [vaultwarden]: https://github.com/dani-garcia/vaultwarden
