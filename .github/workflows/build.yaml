@@ -64,11 +64,3 @@ jobs:
             BUILD_DESCRIPTION=Open source password management solution
             BUILD_VERSION=${{ steps.version.outputs.version }}
             BUILD_REPOSITORY=pravets/app-vaultwarden
-
-      - name: 👀 Make package public
-        run: |
-          gh api --method PATCH \
-            "user/packages/container/vaultwarden-${{ matrix.arch }}" \
-            -f visibility=public
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
