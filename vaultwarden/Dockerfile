@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.3.0
+ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.5.2
 ###############################################################################
 # Get prebuilt containers from Vaultwarden
 ###############################################################################
@@ -23,10 +23,10 @@ RUN \
     apt-get update \
     \
     && apt-get install -y --no-install-recommends \
-        libmariadb-dev-compat=1:11.8.6-0+deb13u1 \
-        libpq5=17.10-0+deb13u1 \
-        nginx=1.26.3-3+deb13u7 \
-        sqlite3=3.46.1-7+deb13u1 \
+        libmariadb-dev-compat=1:11.8.9+ds-0+deb13u1 \
+        libpq5=17.12-0+deb13u1 \
+        nginx=1.26.3-3+deb13u10 \
+        sqlite3=3.46.1-7+deb13u2 \
     && apt-get clean \
     && rm -f -r \
         /etc/nginx \

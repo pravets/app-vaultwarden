@@ -4,9 +4,6 @@
 ![Project Stage][project-stage-shield]
 [![License][license-shield]](LICENSE.md)
 
-![Supports aarch64 Architecture][aarch64-shield]
-![Supports amd64 Architecture][amd64-shield]
-
 [![Github Actions][github-actions-shield]][github-actions]
 ![Project Maintenance][maintenance-shield]
 [![GitHub Activity][commits-shield]][commits]
@@ -14,6 +11,8 @@
 Open source password management solution.
 
 ## About
+
+Vaultwarden is a server implementation of the Bitwarden Client API, written in Rust and compatible with official Bitwarden clients.
 
 Bitwarden is an open-source password manager that can store sensitive
 information such as website credentials in an encrypted vault.
@@ -104,6 +103,8 @@ SOFTWARE.
 [commits-shield]: https://img.shields.io/github/commit-activity/y/pravets/app-vaultwarden.svg
 [commits]: https://github.com/pravets/app-vaultwarden/commits/master
 [contributors]: https://github.com/pravets/app-vaultwarden/graphs/contributors
+[discord-ha]: https://discord.gg/c5DvZ4e
+[discord]: https://discord.me/hassioaddons
 [docs]: https://github.com/pravets/app-vaultwarden/blob/master/vaultwarden/DOCS.md
 [forum]: https://community.home-assistant.io/t/home-assistant-community-add-on-bitwarden-rs/115573
 [frenck]: https://github.com/frenck
