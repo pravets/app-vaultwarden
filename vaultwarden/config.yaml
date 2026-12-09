@@ -1,6 +1,6 @@
 ---
 name: Vaultwarden
-version: 1.37.5
+version: dev
 slug: bitwarden
 description: Open source password management solution
 url: https://github.com/pravets/app-vaultwarden
