@@ -12,11 +12,13 @@ This release contains security fixes from upstream Vaultwarden. **We strongly ad
 ## ⬆️ What's Changed
 
 ### Vaultwarden Server
+
 - Bumped Vaultwarden to **1.37.5** ([upstream release](https://github.com/dani-garcia/vaultwarden/releases/tag/1.37.5))
 - Bundled web vault updated to v2026.10.1
 - **Note:** This update is required for web vault 2026.7.1+ to turn two-step login methods on or off, and for 2026.9.0+ to take over an account through emergency access.
 
 ### Base Image & Dependencies
+
 - debian-base: 9.3.0 → 9.5.2
 - libmariadb-dev-compat: 1:11.8.6 → 1:11.8.9+ds
 - libpq5: 17.10 → 17.12
@@ -24,10 +26,12 @@ This release contains security fixes from upstream Vaultwarden. **We strongly ad
 - sqlite3: 3.46.1-7+deb13u1 → 3.46.1-7+deb13u2
 
 ### CI/CD
+
 - hassio-addons/workflows: v2.0.6 → v5.0.0
 - Renovate: switched from Repology to native deb datasource for apt pins
 
 ### Fixes
+
 - Fixed nginx pin mismatch with nginx-common (deb13u12)
 - Reverted s6-overlay user bundle migration (incompatible with debian-base 9.3.0 in CI)
 
