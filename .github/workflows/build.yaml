@@ -33,7 +33,7 @@ jobs:
       - name: ℹ️ Determine version
         id: version
         run: |
-          version=$(git describe --tags --exact-match 2>/dev/null || true)
+          version=$(git describe --tags --exact-match 2>/dev/null | sed 's/^v//' || true)
           if [ -z "${version}" ]; then
             version=$(yq -r '.version' vaultwarden/config.yaml)
           fi
