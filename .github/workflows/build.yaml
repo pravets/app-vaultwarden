@@ -7,6 +7,11 @@ on:
     branches:
       - master
   workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to tag the image with (defaults to git tag or config.yaml)"
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -33,7 +38,10 @@ jobs:
       - name: ℹ️ Determine version
         id: version
         run: |
-          version=$(git describe --tags --exact-match 2>/dev/null | sed 's/^v//' || true)
+          version="${{ inputs.version }}"
+          if [ -z "${version}" ]; then
+            version=$(git describe --tags --exact-match 2>/dev/null | sed 's/^v//' || true)
+          fi
           if [ -z "${version}" ]; then
             version=$(yq -r '.version' vaultwarden/config.yaml)
           fi
@@ -64,7 +72,6 @@ jobs:
             ghcr.io/pravets/vaultwarden-${{ matrix.arch }}:${{ steps.version.outputs.version }}
             ghcr.io/pravets/vaultwarden-${{ matrix.arch }}:latest
           build-args: |
-            BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.3.0
             BUILD_ARCH=${{ matrix.arch }}
             BUILD_NAME=Vaultwarden
             BUILD_DESCRIPTION=Open source password management solution
