@@ -48,6 +48,20 @@ jobs:
           echo "version=${version}" >> "$GITHUB_OUTPUT"
           echo "Add-on version: ${version}"
 
+      - name: 🏷️ Determine image tags
+        id: tags
+        run: |
+          version="${{ steps.version.outputs.version }}"
+          image="ghcr.io/pravets/vaultwarden-${{ matrix.arch }}"
+          tags="${image}:${version}"
+          # "latest" must keep pointing at a released version, never a dev build
+          if [ "${version}" != "dev" ]; then
+            tags="$(printf '%s\n%s:latest' "${tags}" "${image}")"
+          fi
+          printf 'list<<EOF\n%s\nEOF\n' "${tags}" >> "$GITHUB_OUTPUT"
+          echo "Tags:"
+          echo "${tags}"
+
       - name: 🏗️ Set up QEMU
         uses: docker/setup-qemu-action@v3
 
@@ -68,9 +82,7 @@ jobs:
           file: vaultwarden/Dockerfile
           platforms: ${{ matrix.platform }}
           push: true
-          tags: |
-            ghcr.io/pravets/vaultwarden-${{ matrix.arch }}:${{ steps.version.outputs.version }}
-            ghcr.io/pravets/vaultwarden-${{ matrix.arch }}:latest
+          tags: ${{ steps.tags.outputs.list }}
           build-args: |
             BUILD_ARCH=${{ matrix.arch }}
             BUILD_NAME=Vaultwarden
